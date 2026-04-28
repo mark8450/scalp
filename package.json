@@ -1,0 +1,20 @@
+{
+  "name": "scalping-bot",
+  "version": "1.0.0",
+  "description": "Discord scalping bot with TwelveData market data, technical indicators, and Groq AI signals",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy-commands": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "groq-sdk": "^0.8.0",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
